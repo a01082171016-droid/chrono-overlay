@@ -1,0 +1,48 @@
+{
+  "title": "Мой план на день",
+  "last_updated": "2026-08-17T03:30:00",
+  "tasks": [
+    {
+      "id": 1,
+      "time": "09:00",
+      "text": "Утренний кофе и проверка почты / сообщений",
+      "completed": false,
+      "priority": "normal"
+    },
+    {
+      "id": 2,
+      "time": "10:00",
+      "text": "Фокусная работа над главным проектом / кодом",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 3,
+      "time": "12:30",
+      "text": "Синхронизация / ревью задач и пулл-реквестов",
+      "completed": false,
+      "priority": "normal"
+    },
+    {
+      "id": 4,
+      "time": "13:30",
+      "text": "Обед и перерыв на отдых",
+      "completed": false,
+      "priority": "low"
+    },
+    {
+      "id": 5,
+      "time": "15:00",
+      "text": "Тестирование и исправление замечаний",
+      "completed": false,
+      "priority": "high"
+    },
+    {
+      "id": 6,
+      "time": "17:30",
+      "text": "Подведение итогов дня и план на завтра",
+      "completed": false,
+      "priority": "normal"
+    }
+  ]
+}
